@@ -48,3 +48,5 @@ https://github.com/Silverfeelin/SkyGame-Planner/issues/new?template=spirit-tree.
 ![Image](https://github.com/user-attachments/assets/47ba39d1-054f-4429-b16c-11b2ca1933cb)
 
 ![image](https://github.com/user-attachments/assets/8e1d6a76-888d-455d-b4b4-6f78789ac1a6)
+
+![image](https://github.com/user-attachments/assets/648c4173-5c0b-44b4-a6d9-cfb26a3421f6)
