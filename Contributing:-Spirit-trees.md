@@ -1,6 +1,3 @@
-Not a developer, but still interested in contributing?  
-Simply creating an issue to let us know a spirit tree is missing or incorrect already helps a lot, but you can go one step beyond and provide the spirit tree without any programming knowledge!
-
 It is recommended to create or modify spirit trees on a computer. Although the spirit tree editor should work fine on mobile, it can be quite tedious to use.
 
 # Type of spirit tree
