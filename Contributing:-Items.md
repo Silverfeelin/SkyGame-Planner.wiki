@@ -88,3 +88,8 @@ Example
 | Preview | `/assets/game/dyes/outfit/Performance_storyteller.jpg` | [Image](http://sky-planner.com/assets/game/dyes/outfit/Performance_storyteller.jpg) |
 | Info | `/assets/game/dyes/outfit/2slots_Performance_storyteller.jpg` | [Image](http://sky-planner.com/assets/game/dyes/outfit/2slots_Performance_storyteller.jpg) |
 
+# Saving
+
+When you're done with the item, you can press the "Save" button. Please attach this JSON file with your new issue! If you're adding or changing multiple items, please attach all of them in a single issue.
+
+### [Create a new issue](https://github.com/Silverfeelin/SkyGame-Planner/issues/new?template=item.md)
