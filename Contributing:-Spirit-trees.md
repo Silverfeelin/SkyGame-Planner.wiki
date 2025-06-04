@@ -10,7 +10,7 @@ If a spirit tree is missing, you can create your own in the [Spirit Tree Editor]
 
 ## Modifying spirit trees
 
-If a spirit tree has changed, you can make changes to the tree.
+If a spirit tree has changed in-game, you can make changes to the tree.
 
 * For small revisions, such as corrections to wrong data, the existing tree should be modified.  
   For example, if the website shows a price of 45 candles while the in-game price is 55 candles.  
