@@ -90,6 +90,8 @@ Example
 
 # Saving
 
-When you're done with the item, you can press the "Save" button. Please attach this JSON file with your new issue! If you're adding or changing multiple items, please attach all of them in a single issue.
+When you're done with the item, you can press the "Save" button. This downloads a JSON file to your computer. Please attach this JSON file with your new issue! If you're adding or changing multiple items, please attach all of them in a single issue.
+
+> For custom items in the spirit tree editor, the items you use in the spirit tree are automatically included in the spirit tree export!
 
 ### [Create a new issue](https://github.com/Silverfeelin/SkyGame-Planner/issues/new?template=item.md)
