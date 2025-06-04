@@ -53,13 +53,13 @@ A link to an image of the item icon. Please refer to [Preview images](#preview-i
 **Preview image link**  
 A link to an image of the item preview. Please refer to [Preview images](#preview-images).
 
-**Dyes**
+**Dyes**  
 The amount of dye slots (separate sections that can be dyed). Please refer to [Dye preview images](#dye-preview-images).
 
-**Dye preview link**
+**Dye preview link**  
 A link to an image of the dye preview.
 
-**Dye info link**
+**Dye info link**  
 A link to an image of the dye preview, with highlighted dyeable sections. Please refer to [Dye preview images](#dye-preview-images).
 
 ## Preview images
