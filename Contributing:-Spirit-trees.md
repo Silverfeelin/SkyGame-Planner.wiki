@@ -16,6 +16,7 @@ If a spirit tree has changed in-game, you can make changes to the tree.
   For example, if the website shows a price of 45 candles while the in-game price is 55 candles.  
 * If a spirit tree changes in Sky, or a spirit revisits, then a new version of the tree should be created.  
   For example, when a Traveling Spirit appears or when a Season Guide starts charging 3 candles for their hearts.
+* When a placeholder tree is shown (empty tree with one question mark), please always create a new version of the tree. The placeholder tree is reused across multiple pages.
 
 To modify or copy a spirit tree, access the "Edit tree" button from the menu in the top right of any spirit tree:
 
