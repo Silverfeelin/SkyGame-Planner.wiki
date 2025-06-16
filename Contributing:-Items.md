@@ -4,6 +4,7 @@ There are a few ways to access the item editor.
 
 * By clicking on "Suggest changes" on any item page, i.e. https://sky-planner.com/item/EEQZwFIJRs
 * By clicking on "Suggest new item" on the items page at https://sky-planner.com/item, or visiting http://sky-planner.com/editor/item/0 directly.
+  * To go to the item page from a spirit tree: click on 'Unlock' in the top left of the tree, then 'Navigate', then the item.
 * By adding a "Custom item" in the spirit tree editor, as described in [Contributing: Spirit trees](https://github.com/Silverfeelin/SkyGame-Planner/wiki/Contributing:-Spirit-trees#custom-items).
 
 # Item details
