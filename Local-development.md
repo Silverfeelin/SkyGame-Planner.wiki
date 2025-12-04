@@ -21,7 +21,7 @@
 To make sure your project is up to date, periodically follow these steps:
 
 * Fetch and pull the latest changes from the original repository.
-* Update your installed version `skygame-data` package by running `npm install`.
+* Update your installed version of the `skygame-data` package by running `npm install`.
 
 # Running locally
 
