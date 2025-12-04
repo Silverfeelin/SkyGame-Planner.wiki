@@ -40,3 +40,16 @@ If you want to contribute to SkyGame-Data and verify your changes locally, you c
 * Instead of starting SkyGame-Planner with `npm run start`, use `npm run start-proxy`. This will tell the planner to load data from the local URL.
   * If everything works correctly you can view the raw data at http://localhost:4200/proxy/everything.json
 * Whenever you make changes to the data files, make sure to refresh the Sky Planner page to load the updated data.
+
+# Quick Access
+
+After setting everything up, starting everything becomes easier.  
+Using VS Code, you can quickly access the NPM Scripts through the file explorer view.
+
+<img width="416" height="238" alt="image" src="https://github.com/user-attachments/assets/c7afbe6a-8007-485f-863f-051e533da122" />
+
+Now you only need to open SkyGame-Planner and press the Run button next to the `start`.  
+For data contributors, open both SkyGame-Planner to run `start-proxy` and SkyGame-Data to run `serve`.
+
+<img width="379" height="231" alt="image" src="https://github.com/user-attachments/assets/1066e789-bc65-43f9-bb00-a686ce49cf4b" />
+<img width="372" height="207" alt="image" src="https://github.com/user-attachments/assets/a73a6620-145b-43c3-ad34-efeb90493e8d" />
