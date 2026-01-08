@@ -1,3 +1,8 @@
+> [!TIP]
+> Before following these instructions, please make sure someone else hasn't already suggested or contributed these changes.  
+> You can find other issues and suggestions here: [SkyGame-Planner/Issues](https://github.com/Silverfeelin/SkyGame-Planner/issues)  
+> You can find pending data contributions here: [SkyGame-Data/Pulls](https://github.com/Silverfeelin/SkyGame-Data/pulls)
+
 To help us add new items or make changes to existing items the item editor may be used.
 
 There are a few ways to access the item editor.
