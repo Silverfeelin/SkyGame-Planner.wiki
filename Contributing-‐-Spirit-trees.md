@@ -1,4 +1,10 @@
-It is recommended to create or modify spirit trees on a computer. Although the spirit tree editor should work fine on mobile, it can be quite tedious to use.
+> [!TIP]
+> Before following these instructions, please make sure someone else hasn't already suggested or contributed these changes.  
+> You can find other issues and suggestions here: [SkyGame-Planner/Issues](https://github.com/Silverfeelin/SkyGame-Planner/issues)  
+> You can find pending data contributions here: [SkyGame-Data/Pulls](https://github.com/Silverfeelin/SkyGame-Data/pulls)
+
+> [!TIP]
+> It is recommended to create or modify spirit trees on a computer. Although the spirit tree editor should work fine on mobile, it can be quite tedious to use.
 
 # Type of spirit tree
 
